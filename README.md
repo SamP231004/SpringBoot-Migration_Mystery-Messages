@@ -2,7 +2,7 @@
 
 **Mystery Messages** is a full-stack anonymous messaging platform where users can send and receive messages without revealing their identity. Integrated with **Gemini AI**, the application helps users generate creative and thoughtful message suggestions. This version features a modern **Next.js frontend** powered by a robust **Java Spring Boot backend**, combining an engaging user experience with a scalable and production-ready architecture.
 
-🌐 **Live Site**: [https://samp231004-mystery-messages.onrender.com](https://samp231004-mystery-messages.onrender.com)
+🌐 **Live Site**: [https://spring-boot-migration-mystery-messa.vercel.app/](https://spring-boot-migration-mystery-messa.vercel.app/)
 
 ---
 
